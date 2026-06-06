@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💰 Expense Tracker</h1>
+
+    <div class="card">
+        <h2 id="balance">Balance: ₹0</h2>
+    </div>
+
+    <input type="text" id="desc" placeholder="Enter description">
+    <input type="number" id="amount" placeholder="Enter amount (+ income / - expense)">
+
+    <button onclick="addTransaction()">Add Transaction</button>
+
+    <h2 class="section-title">History</h2>
+
+    <div id="list"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
